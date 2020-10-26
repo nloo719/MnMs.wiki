@@ -8,4 +8,6 @@ This program was created at Stony Brook University as a class project (Design of
 
 Managing stress comes with its benefits and drawbacks. Lowering stress makes exams harder, or your time for exams is cut. On the other side of the coin, increasing your stress can lower the difficulty for exams or increase the time you have. Just don't overload on stress; you'll lose if you do!
 
+Minds & Matters was created by: Hamed Diakite, Nicholas Loo, and Eric Zheng. Each member collaborated on different parts of the game, coding parts of the game separately and merging them into one functional program!
+
 See the live version [here.](https://repl.it/@MindsAndMatters/MindsAndMatters#Main.java)
