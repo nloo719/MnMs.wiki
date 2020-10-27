@@ -1,0 +1,3 @@
+This page is purely for evaluating the games of other teams in the course.
+* **Team A:** Strong story to motivate the player, inspired from White Chicks. Lots of details into where the player can go, what they can do to progress, and what can go wrong. Non-linear game, but requires a lot of backtracking to previous levels if you make the wrong decisions. Maybe commit to decisions, but create a different ending?
+* **Team B:** 
